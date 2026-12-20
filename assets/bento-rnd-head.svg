@@ -52,7 +52,7 @@
       <tspan fill="#7dd3fc" font-weight="700">"name"</tspan><tspan fill="#bae6fd">:     </tspan><tspan fill="#ffffff" font-weight="600">"Alex Kuriakose"</tspan><tspan fill="#bae6fd">,</tspan>
     </text>
     <text x="42" y="116">
-      <tspan fill="#7dd3fc" font-weight="700">"role"</tspan><tspan fill="#bae6fd">:     </tspan><tspan fill="#e0f2fe" font-weight="600">"Senior R&amp;D Head"</tspan><tspan fill="#bae6fd">,</tspan>
+      <tspan fill="#7dd3fc" font-weight="700">"role"</tspan><tspan fill="#bae6fd">:     </tspan><tspan fill="#e0f2fe" font-weight="600">"R&amp;D Team Head"</tspan><tspan fill="#bae6fd">,</tspan>
     </text>
     <text x="42" y="140">
       <tspan fill="#7dd3fc" font-weight="700">"focus"</tspan><tspan fill="#bae6fd">:    </tspan><tspan fill="#ffffff">["Applied AI", "R&amp;D", "Data Science"]</tspan><tspan fill="#bae6fd">,</tspan>

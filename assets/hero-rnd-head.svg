@@ -147,7 +147,7 @@
 
     <!-- Role Subtitle -->
     <text x="48" y="153" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="700">
-      <tspan fill="#ffffff">Senior Research &amp; Development Head</tspan>
+      <tspan fill="#ffffff">Research and Development Team Head</tspan>
       <tspan fill="#bae6fd" fill-opacity="0.8">  •  </tspan>
       <tspan fill="#e0f2fe">AI &amp; Data</tspan>
     </text>

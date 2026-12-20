@@ -23,7 +23,7 @@
   <g font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13">
     <circle cx="26" cy="66" r="3" fill="#bae6fd"/>
     <text x="38" y="70" fill="#e0f2fe" font-weight="600">Role:</text>
-    <text x="368" y="70" text-anchor="end" fill="#ffffff" font-weight="700">Senior R&amp;D Head</text>
+    <text x="368" y="70" text-anchor="end" fill="#ffffff" font-weight="700">R&amp;D Team Head</text>
 
     <circle cx="26" cy="91" r="3" fill="#ffffff"/>
     <text x="38" y="95" fill="#e0f2fe" font-weight="600">Domain:</text>

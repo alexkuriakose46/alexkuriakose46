@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-rnd.svg" width="100%" alt="Alex Kuriakose — Senior Research and Development Head" />
+<img src="./assets/hero-rnd-head.svg" width="100%" alt="Alex Kuriakose — Research and Development Team Head" />
 
 <br><br>
 
@@ -8,7 +8,7 @@
 
 <br><br>
 
-<img src="./assets/bento-rnd.svg" width="100%" alt="R&D Overview and Core Pillars" />
+<img src="./assets/bento-rnd-head.svg" width="100%" alt="R&D Overview and Core Pillars" />
 
 </div>
 
@@ -33,7 +33,7 @@
 <br>
 
 <p align="center">
-  <img height="165" src="./assets/rnd-snapshot.svg" alt="R&D Snapshot" />
+  <img height="165" src="./assets/rnd-team-snapshot.svg" alt="R&D Snapshot" />
   &nbsp;&nbsp;
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexkuriakose46&theme=tokyonight&border_color=7dd3fc&border_radius=14&bg_color=064e89&title_color=ffffff&text_color=e0f2fe" alt="Top Languages" />
 </p>
@@ -48,6 +48,6 @@
 
 <div align="center">
 
-<img src="./assets/footer-rnd.svg" width="100%" alt="Let's build something extraordinary" />
+<img src="./assets/footer-rnd-head.svg" width="100%" alt="Let's build something extraordinary" />
 
 </div>
