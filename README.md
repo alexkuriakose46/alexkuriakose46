@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-showcase.svg" width="100%" alt="Alex Kuriakose — AI Data Science Engineer" />
+<img src="./assets/hero-showcase.svg?v=2" width="100%" alt="Alex Kuriakose — AI Data Science Engineer" />
 
 <br><br>
 
