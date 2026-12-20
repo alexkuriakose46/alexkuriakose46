@@ -1,281 +1,307 @@
-<svg width="100%" viewBox="0 0 900 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alex Kuriakose - AI Data Science Engineer">
+<svg width="100%" viewBox="0 0 900 356" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alex Kuriakose — AI Data Science Engineer">
   <defs>
-    <!-- Background Gradient -->
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="340" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#050814"/>
-      <stop offset="50%" stop-color="#0b1326"/>
-      <stop offset="100%" stop-color="#060a16"/>
-    </linearGradient>
-
-    <!-- Animated Neon Border Gradient -->
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00f5d4">
-        <animate attributeName="stop-color" values="#00f5d4;#38bdf8;#8b5cf6;#00f5d4" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" stop-color="#8b5cf6">
-        <animate attributeName="stop-color" values="#8b5cf6;#00f5d4;#38bdf8;#8b5cf6" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" stop-color="#38bdf8">
-        <animate attributeName="stop-color" values="#38bdf8;#8b5cf6;#00f5d4;#38bdf8" dur="8s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
-
-    <!-- Name Typography Gradient -->
-    <linearGradient id="nameGrad" x1="44" y1="80" x2="430" y2="128" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="55%" stop-color="#e0f2fe"/>
+    <!-- Vivid Sky Blue Gradient Canvas -->
+    <linearGradient id="skyBase" x1="0" y1="0" x2="900" y2="356" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#074478"/>
+      <stop offset="42%" stop-color="#0284c7"/>
+      <stop offset="78%" stop-color="#0ea5e9"/>
       <stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
 
-    <!-- Accent Divider Gradient -->
-    <linearGradient id="dividerGrad" x1="44" y1="0" x2="490" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00f5d4"/>
-      <stop offset="55%" stop-color="#8b5cf6"/>
-      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    <!-- Aurora Silk Waves -->
+    <linearGradient id="aurora1" x1="0" y1="120" x2="900" y2="356" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#bae6fd" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.28"/>
     </linearGradient>
 
-    <!-- Ambient Glows -->
-    <radialGradient id="coreAura" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.24"/>
-      <stop offset="48%" stop-color="#7c3aed" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    <linearGradient id="aurora2" x1="100" y1="356" x2="900" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0369a1" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.38"/>
+    </linearGradient>
+
+    <!-- Sunburst / Radial Highlights -->
+    <radialGradient id="topGlow" cx="78%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#7dd3fc" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="leftAura" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16"/>
-      <stop offset="65%" stop-color="#6366f1" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    <radialGradient id="prismAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#bae6fd" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="orbCore" cx="40%" cy="35%" r="60%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="35%" stop-color="#22d3ee"/>
-      <stop offset="100%" stop-color="#7c3aed"/>
+    <!-- 3D Glass Sphere Gradients -->
+    <radialGradient id="glassOrb" cx="32%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#bae6fd" stop-opacity="0.65"/>
+      <stop offset="80%" stop-color="#0284c7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.75"/>
     </radialGradient>
 
-    <!-- Architectural Grid Pattern -->
-    <pattern id="techGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.48"/>
-      <circle cx="0" cy="0" r="1" fill="#38bdf8" fill-opacity="0.22"/>
+    <!-- 3D Crystal Cube Faces -->
+    <linearGradient id="cubeTop" x1="662" y1="92" x2="774" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="662" y1="124" x2="718" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.68"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="718" y1="156" x2="774" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#075985" stop-opacity="0.78"/>
+    </linearGradient>
+
+    <!-- Glowing Card Border -->
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="900" y2="356" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+
+    <!-- Subtle Dot Grid -->
+    <pattern id="skyDots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.1" fill="#ffffff" fill-opacity="0.18"/>
     </pattern>
 
-    <!-- Soft Grid Fade Mask -->
-    <radialGradient id="gridFadeGrad" cx="52%" cy="50%" r="58%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
-      <stop offset="75%" stop-color="#ffffff" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </radialGradient>
-    <mask id="gridMask">
-      <rect width="900" height="340" fill="url(#gridFadeGrad)"/>
-    </mask>
-
-    <!-- Subtle Cyan Glow Filter -->
-    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+    <!-- Soft Shadow / Bloom -->
+    <filter id="textShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#03396c" flood-opacity="0.55"/>
+    </filter>
+    <filter id="whiteBloom" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
 
-    <filter id="strongGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="6" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <clipPath id="cardClip">
-      <rect x="2" y="2" width="896" height="336" rx="18"/>
+    <clipPath id="heroClip">
+      <rect x="2" y="2" width="896" height="352" rx="22"/>
     </clipPath>
   </defs>
 
-  <!-- Main Card Background -->
-  <g clip-path="url(#cardClip)">
-    <rect x="2" y="2" width="896" height="336" rx="18" fill="url(#bgGrad)"/>
-    <rect x="2" y="2" width="896" height="336" fill="url(#techGrid)" mask="url(#gridMask)"/>
+  <g clip-path="url(#heroClip)">
+    <!-- Sky Blue Canvas -->
+    <rect x="2" y="2" width="896" height="352" rx="22" fill="url(#skyBase)"/>
+    <rect x="2" y="2" width="896" height="352" fill="url(#skyDots)"/>
+    <rect x="2" y="2" width="896" height="352" fill="url(#topGlow)"/>
 
-    <!-- Ambient Volumetric Glows -->
-    <circle cx="230" cy="145" r="240" fill="url(#leftAura)"/>
-    <circle cx="715" cy="170" r="200" fill="url(#coreAura)"/>
+    <!-- Flowing Luminous Aurora Silk Waves -->
+    <path d="M -20 265 Q 200 180 440 245 T 920 155 L 920 370 L -20 370 Z" fill="url(#aurora2)">
+      <animate attributeName="d"
+        values="M -20 265 Q 200 180 440 245 T 920 155 L 920 370 L -20 370 Z;M -20 240 Q 220 300 470 215 T 920 185 L 920 370 L -20 370 Z;M -20 265 Q 200 180 440 245 T 920 155 L 920 370 L -20 370 Z"
+        dur="11s" repeatCount="indefinite"/>
+    </path>
 
-    <!-- Subtle Twinkling Background Nodes -->
-    <g fill="#7dd3fc">
-      <circle cx="535" cy="48" r="1.4" opacity="0.4">
-        <animate attributeName="opacity" values="0.15;0.85;0.15" dur="3.4s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="585" cy="295" r="1.5" opacity="0.3">
-        <animate attributeName="opacity" values="0.2;0.9;0.2" dur="4.1s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="848" cy="92" r="1.2" opacity="0.5">
-        <animate attributeName="opacity" values="0.15;0.8;0.15" dur="2.9s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="486" cy="128" r="1.3" opacity="0.3">
-        <animate attributeName="opacity" values="0.1;0.75;0.1" dur="3.8s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="615" cy="52" r="1.1" opacity="0.4">
-        <animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.5s" repeatCount="indefinite"/>
+    <path d="M -20 305 Q 240 230 500 285 T 920 220 L 920 370 L -20 370 Z" fill="url(#aurora1)">
+      <animate attributeName="d"
+        values="M -20 305 Q 240 230 500 285 T 920 220 L 920 370 L -20 370 Z;M -20 285 Q 250 325 520 250 T 920 245 L 920 370 L -20 370 Z;M -20 305 Q 240 230 500 285 T 920 220 L 920 370 L -20 370 Z"
+        dur="8.5s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Floating Translucent Glass Bokeh Spheres -->
+    <circle cx="574" cy="64" r="18" fill="url(#glassOrb)" opacity="0.65">
+      <animate attributeName="cy" values="64;54;64" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="852" cy="298" r="24" fill="url(#glassOrb)" opacity="0.55">
+      <animate attributeName="cy" values="298;286;298" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="554" cy="306" r="10" fill="url(#glassOrb)" opacity="0.7">
+      <animate attributeName="cy" values="306;296;306" dur="5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Twinkling Star Sparkles -->
+    <g fill="#ffffff">
+      <path d="M 608 42 L 610 48 L 616 50 L 610 52 L 608 58 L 606 52 L 600 50 L 606 48 Z" opacity="0.8">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 856 112 L 857.5 116.5 L 862 118 L 857.5 119.5 L 856 124 L 854.5 119.5 L 850 118 L 854.5 116.5 Z" opacity="0.75">
+        <animate attributeName="opacity" values="0.9;0.25;0.9" dur="3.6s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="595" cy="188" r="2" opacity="0.7">
+        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.8s" repeatCount="indefinite"/>
       </circle>
     </g>
 
-    <!-- Corner Precision HUD Brackets -->
-    <g stroke="#22d3ee" stroke-width="1.5" stroke-opacity="0.55" fill="none">
-      <path d="M 18 34 L 18 18 L 34 18"/>
-      <path d="M 866 18 L 882 18 L 882 34"/>
-      <path d="M 18 306 L 18 322 L 34 322"/>
-      <path d="M 866 322 L 882 322 L 882 306"/>
-    </g>
+    <!-- LEFT FROSTED GLASS PANEL -->
+    <rect x="26" y="24" width="514" height="308" rx="20" fill="#042646" fill-opacity="0.46" stroke="#e0f2fe" stroke-opacity="0.48" stroke-width="1.3"/>
 
-    <!-- LEFT SECTION: IDENTITY & TELEMETRY -->
-    <!-- Live Status Pill -->
-    <rect x="44" y="34" width="258" height="28" rx="14" fill="#0f172a" fill-opacity="0.9" stroke="#22d3ee" stroke-opacity="0.38" stroke-width="1"/>
-    <circle cx="62" cy="48" r="4" fill="#22c55e">
+    <!-- Top Live Pill -->
+    <rect x="48" y="44" width="292" height="28" rx="14" fill="#ffffff" fill-opacity="0.14" stroke="#e0f2fe" stroke-opacity="0.52" stroke-width="1"/>
+    <circle cx="66" cy="58" r="4.2" fill="#4ade80">
       <animate attributeName="opacity" values="1;0.55;1" dur="2s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="62" cy="48" r="4" fill="none" stroke="#22c55e" stroke-width="1.2">
-      <animate attributeName="r" values="4;10" dur="2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.8;0" dur="2s" repeatCount="indefinite"/>
+    <circle cx="66" cy="58" r="4.2" fill="none" stroke="#86efac" stroke-width="1.3">
+      <animate attributeName="r" values="4.2;10.5" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;0" dur="2s" repeatCount="indefinite"/>
     </circle>
-    <text x="76" y="52" fill="#a5f3fc" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">AI &amp; DATA LAB  •  ACTIVE</text>
+    <text x="80" y="62" fill="#ffffff" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">AI &amp; DATA SCIENCE  •  KERALA, IN</text>
 
-    <!-- Display Name -->
-    <text x="44" y="118" fill="url(#nameGrad)" filter="url(#softGlow)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">Alex Kuriakose</text>
+    <!-- Hero Display Name -->
+    <text x="48" y="122" fill="#ffffff" filter="url(#textShadow)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="49" font-weight="800" letter-spacing="-0.8">Alex Kuriakose</text>
 
     <!-- Role Subtitle -->
-    <text x="44" y="149" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="600">
-      <tspan fill="#22d3ee">AI Data Science Engineer</tspan>
-      <tspan fill="#475569">   |   </tspan>
-      <tspan fill="#c4b5fd">Full-Stack Web Architect</tspan>
+    <text x="48" y="153" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">
+      <tspan fill="#bae6fd">AI Data Science Engineer</tspan>
+      <tspan fill="#7dd3fc" fill-opacity="0.7">  •  </tspan>
+      <tspan fill="#ffffff">Full-Stack Architect</tspan>
     </text>
 
-    <!-- Animated Glowing Divider Line -->
-    <rect x="44" y="167" width="465" height="2" rx="1" fill="url(#dividerGrad)"/>
-    <circle cx="44" cy="168" r="2.6" fill="#00f5d4" filter="url(#softGlow)">
-      <animate attributeName="cx" values="44;440;44" dur="5.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.9;0.25;0.9" dur="5.5s" repeatCount="indefinite"/>
-    </circle>
+    <!-- Glowing White-Sky Accent Divider -->
+    <rect x="48" y="170" width="468" height="2.2" rx="1.1" fill="#ffffff" fill-opacity="0.28"/>
+    <rect x="48" y="170" width="160" height="2.2" rx="1.1" fill="#ffffff" filter="url(#whiteBloom)">
+      <animate attributeName="x" values="48;356;48" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
 
-    <!-- Glass Manifesto / Quote Terminal Bar (Cross-fading Phrases) -->
-    <rect x="44" y="186" width="472" height="44" rx="10" fill="#091020" fill-opacity="0.92" stroke="#1e3a5f" stroke-width="1"/>
-    <text x="61" y="213" fill="#22d3ee" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="14.5" font-weight="700">&gt;_</text>
+    <!-- Frosted Terminal Quote Bar -->
+    <rect x="48" y="189" width="468" height="44" rx="11" fill="#031b35" fill-opacity="0.62" stroke="#bae6fd" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="65" y="216" fill="#38bdf8" font-family="'Cascadia Code', Consolas, monospace" font-size="15" font-weight="700">&gt;_</text>
 
-    <g font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="13.8" font-weight="600">
-      <text x="86" y="213" fill="#f8fafc" opacity="1">
+    <g font-family="'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="600">
+      <text x="90" y="216" fill="#ffffff" opacity="1">
         Reality is still a work in progress.
         <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.21;0.25;0.96;1" dur="16s" repeatCount="indefinite"/>
       </text>
-      <text x="86" y="213" fill="#e0f2fe" opacity="0">
-        Designing intelligent algorithms &amp; living UI.
+      <text x="90" y="216" fill="#e0f2fe" opacity="0">
+        I wonder what if — turning data into AI.
         <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.24;0.28;0.47;0.51;1" dur="16s" repeatCount="indefinite"/>
       </text>
-      <text x="86" y="213" fill="#f8fafc" opacity="0">
-        Not here to repeat what's been done.
+      <text x="90" y="216" fill="#ffffff" opacity="0">
+        Designing intelligent models &amp; living UI.
         <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.50;0.54;0.72;0.76;1" dur="16s" repeatCount="indefinite"/>
       </text>
-      <text x="86" y="213" fill="#e0f2fe" opacity="0">
+      <text x="90" y="216" fill="#e0f2fe" opacity="0">
         What if it could be different?
         <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.79;0.96;1" dur="16s" repeatCount="indefinite"/>
       </text>
     </g>
 
-    <!-- Blinking Terminal Cursor -->
-    <rect x="494" y="200" width="2.5" height="16" rx="1" fill="#22d3ee">
-      <animate attributeName="opacity" values="1;0.15;1" dur="1.05s" repeatCount="indefinite"/>
+    <rect x="496" y="203" width="2.5" height="16" rx="1" fill="#7dd3fc">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- Capability Chips -->
-    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12" font-weight="600">
-      <rect x="44" y="248" width="144" height="32" rx="8" fill="#0d1b32" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="1"/>
-      <circle cx="61" cy="264" r="3.5" fill="#38bdf8"/>
-      <text x="73" y="268" fill="#e0f2fe">Deep Learning</text>
+    <!-- Frosted Capability Pills -->
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12.2" font-weight="700">
+      <rect x="48" y="251" width="144" height="32" rx="9" fill="#ffffff" fill-opacity="0.16" stroke="#e0f2fe" stroke-opacity="0.52" stroke-width="1"/>
+      <circle cx="65" cy="267" r="3.5" fill="#7dd3fc"/>
+      <text x="77" y="271" fill="#ffffff">Deep Learning</text>
 
-      <rect x="198" y="248" width="142" height="32" rx="8" fill="#151536" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="1"/>
-      <circle cx="215" cy="264" r="3.5" fill="#a78bfa"/>
-      <text x="227" y="268" fill="#ede9fe">Data Science</text>
+      <rect x="202" y="251" width="140" height="32" rx="9" fill="#ffffff" fill-opacity="0.16" stroke="#e0f2fe" stroke-opacity="0.52" stroke-width="1"/>
+      <circle cx="219" cy="267" r="3.5" fill="#bae6fd"/>
+      <text x="231" y="271" fill="#ffffff">Data Science</text>
 
-      <rect x="350" y="248" width="166" height="32" rx="8" fill="#0b222e" stroke="#14b8a6" stroke-opacity="0.45" stroke-width="1"/>
-      <circle cx="367" cy="264" r="3.5" fill="#2dd4bf"/>
-      <text x="379" y="268" fill="#ccfbf1">Full-Stack &amp; UI/UX</text>
+      <rect x="352" y="251" width="164" height="32" rx="9" fill="#ffffff" fill-opacity="0.16" stroke="#e0f2fe" stroke-opacity="0.52" stroke-width="1"/>
+      <circle cx="369" cy="267" r="3.5" fill="#ffffff"/>
+      <text x="381" y="271" fill="#ffffff">Full-Stack &amp; UI/UX</text>
     </g>
 
-    <!-- Bottom Signature Strip -->
-    <text x="44" y="308" fill="#94a3b8" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="10.2" letter-spacing="1.1">KERALA, IN  //  PYTORCH  •  TENSORFLOW  •  REACT  •  NODE.JS  •  PYTHON</text>
+    <!-- Bottom Stack Line -->
+    <text x="48" y="311" fill="#e0f2fe" fill-opacity="0.9" font-family="'Cascadia Code', Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="1.1">PYTORCH  •  TENSORFLOW  •  REACT  •  PYTHON  •  SQL</text>
 
-    <!-- RIGHT SECTION: HOLOGRAPHIC NEURAL CORE HUD -->
+    <!-- RIGHT SHOWSTOPPER: 3D FLOATING GLASS AI PRISM + TELEMETRY -->
     <g>
-      <!-- Backdrop Disc -->
-      <circle cx="715" cy="170" r="126" fill="#070c1a" fill-opacity="0.72" stroke="#1e293b" stroke-width="1"/>
+      <!-- Radiant Backdrop Halo -->
+      <circle cx="718" cy="152" r="142" fill="url(#prismAura)"/>
 
-      <!-- Outer Rotating Telemetry Ring -->
+      <!-- Tilted Orbiting Energy Rings -->
+      <ellipse cx="718" cy="154" rx="126" ry="42" transform="rotate(-22 718 154)" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
+      <ellipse cx="718" cy="154" rx="126" ry="42" transform="rotate(-22 718 154)" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="48 220" stroke-linecap="round" filter="url(#whiteBloom)">
+        <animate attributeName="stroke-dashoffset" from="0" to="-268" dur="5.5s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <ellipse cx="718" cy="154" rx="116" ry="38" transform="rotate(22 718 154)" fill="none" stroke="#bae6fd" stroke-opacity="0.38" stroke-width="1.3"/>
+      <ellipse cx="718" cy="154" rx="116" ry="38" transform="rotate(22 718 154)" fill="none" stroke="#bae6fd" stroke-width="2.2" stroke-dasharray="36 220" stroke-linecap="round">
+        <animate attributeName="stroke-dashoffset" from="0" to="256" dur="6.5s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <!-- Floating 3D Glass Isometric Crystal Cube -->
       <g>
-        <circle cx="715" cy="170" r="114" fill="none" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="18 10 6 10"/>
-        <circle cx="715" cy="56" r="3.2" fill="#00f5d4" filter="url(#softGlow)"/>
-        <circle cx="715" cy="284" r="2.6" fill="#38bdf8"/>
-        <animateTransform attributeName="transform" type="rotate" from="0 715 170" to="360 715 170" dur="30s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0,-6;0,6;0,-6" dur="4.4s" repeatCount="indefinite"/>
+
+        <!-- Outer Glow Pulse -->
+        <circle cx="718" cy="154" r="34" fill="#ffffff" fill-opacity="0.18" filter="url(#whiteBloom)">
+          <animate attributeName="r" values="30;38;30" dur="3.2s" repeatCount="indefinite"/>
+        </circle>
+
+        <!-- Isometric Cube Faces -->
+        <polygon points="718,86 778,120 718,154 658,120" fill="url(#cubeTop)" stroke="#ffffff" stroke-opacity="0.88" stroke-width="1.4"/>
+        <polygon points="658,120 718,154 718,222 658,188" fill="url(#cubeLeft)" stroke="#e0f2fe" stroke-opacity="0.75" stroke-width="1.4"/>
+        <polygon points="718,154 778,120 778,188 718,222" fill="url(#cubeRight)" stroke="#bae6fd" stroke-opacity="0.75" stroke-width="1.4"/>
+
+        <!-- Inner Core Energy Orb -->
+        <circle cx="718" cy="154" r="12" fill="#ffffff" filter="url(#whiteBloom)">
+          <animate attributeName="r" values="10.5;13.5;10.5" dur="2.8s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="718" cy="154" r="6" fill="#38bdf8"/>
       </g>
 
-      <!-- Middle Counter-Rotating Orbital Ring -->
-      <g>
-        <circle cx="715" cy="170" r="90" fill="none" stroke="#8b5cf6" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="32 14 4 14"/>
-        <circle cx="805" cy="170" r="3.5" fill="#c084fc" filter="url(#softGlow)"/>
-        <circle cx="625" cy="170" r="2.5" fill="#22d3ee"/>
-        <animateTransform attributeName="transform" type="rotate" from="360 715 170" to="0 715 170" dur="18s" repeatCount="indefinite"/>
+      <!-- Mini Frosted Floating KPI Card (Top Right) -->
+      <rect x="762" y="32" width="114" height="46" rx="11" fill="#042646" fill-opacity="0.54" stroke="#e0f2fe" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="774" y="49" fill="#bae6fd" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">NEURAL.AI</text>
+      <path d="M 775 68 L 791 63 L 806 66 L 823 56 L 840 60 L 862 49" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="862" cy="49" r="2.8" fill="#4ade80"/>
+
+      <!-- Bottom Right Frosted Spectrum / Telemetry Widget -->
+      <rect x="596" y="254" width="246" height="68" rx="13" fill="#042646" fill-opacity="0.54" stroke="#e0f2fe" stroke-opacity="0.52" stroke-width="1"/>
+      <circle cx="614" cy="272" r="3.5" fill="#7dd3fc"/>
+      <text x="625" y="275.5" fill="#ffffff" font-family="'Cascadia Code', Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">DATA TELEMETRY</text>
+      <text x="826" y="275.5" text-anchor="end" fill="#86efac" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700">ACTIVE</text>
+
+      <!-- Live Animated Spectrum Bars -->
+      <g fill="#bae6fd">
+        <rect x="612" y="294" width="12" height="18" rx="3">
+          <animate attributeName="height" values="10;22;10" dur="1.7s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="302;290;302" dur="1.7s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="632" y="288" width="12" height="24" rx="3" fill="#ffffff">
+          <animate attributeName="height" values="24;12;24" dur="2.1s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="288;300;288" dur="2.1s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="652" y="291" width="12" height="21" rx="3">
+          <animate attributeName="height" values="14;25;14" dur="1.9s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="298;287;298" dur="1.9s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="672" y="285" width="12" height="27" rx="3" fill="#ffffff">
+          <animate attributeName="height" values="26;11;26" dur="2.3s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="286;301;286" dur="2.3s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="692" y="293" width="12" height="19" rx="3">
+          <animate attributeName="height" values="12;24;12" dur="1.6s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="300;288;300" dur="1.6s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="712" y="287" width="12" height="25" rx="3" fill="#7dd3fc">
+          <animate attributeName="height" values="23;13;23" dur="2.0s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="289;299;289" dur="2.0s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="732" y="290" width="12" height="22" rx="3" fill="#ffffff">
+          <animate attributeName="height" values="15;26;15" dur="1.8s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="297;286;297" dur="1.8s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="752" y="286" width="12" height="26" rx="3">
+          <animate attributeName="height" values="25;10;25" dur="2.2s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="287;302;287" dur="2.2s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="772" y="292" width="12" height="20" rx="3" fill="#7dd3fc">
+          <animate attributeName="height" values="13;23;13" dur="1.5s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="299;289;299" dur="1.5s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="792" y="288" width="12" height="24" rx="3" fill="#ffffff">
+          <animate attributeName="height" values="22;14;22" dur="2.4s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="290;298;290" dur="2.4s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="812" y="294" width="12" height="18" rx="3">
+          <animate attributeName="height" values="11;21;11" dur="1.85s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="301;291;301" dur="1.85s" repeatCount="indefinite"/>
+        </rect>
       </g>
-
-      <!-- Inner Static Target Ring -->
-      <circle cx="715" cy="170" r="64" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1"/>
-
-      <!-- Neural Hexagon Connections -->
-      <g stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2">
-        <!-- Outer hex -->
-        <polygon points="715,112 765,141 765,199 715,228 665,199 665,141" fill="none" stroke="#8b5cf6" stroke-opacity="0.45"/>
-        <!-- Synapses to core -->
-        <line x1="715" y1="170" x2="715" y2="112"/>
-        <line x1="715" y1="170" x2="765" y2="141"/>
-        <line x1="715" y1="170" x2="765" y2="199"/>
-        <line x1="715" y1="170" x2="715" y2="228"/>
-        <line x1="715" y1="170" x2="665" y2="199"/>
-        <line x1="715" y1="170" x2="665" y2="141"/>
-        <!-- Cross connections -->
-        <line x1="715" y1="112" x2="765" y2="199" stroke-opacity="0.2"/>
-        <line x1="765" y1="141" x2="665" y2="199" stroke-opacity="0.2"/>
-        <line x1="665" y1="141" x2="765" y2="199" stroke-opacity="0.2"/>
-      </g>
-
-      <!-- Moving Data Packets Along Neural Edges -->
-      <circle r="2.6" fill="#00f5d4" filter="url(#softGlow)">
-        <animateMotion dur="3.2s" repeatCount="indefinite" path="M 715 170 L 715 112 L 765 141 L 715 170"/>
-      </circle>
-      <circle r="2.4" fill="#c084fc" filter="url(#softGlow)">
-        <animateMotion dur="3.8s" repeatCount="indefinite" path="M 715 170 L 665 199 L 715 228 L 765 199 L 715 170"/>
-      </circle>
-
-      <!-- Outer Neural Nodes -->
-      <g fill="#0b1326" stroke="#22d3ee" stroke-width="1.6">
-        <circle cx="715" cy="112" r="5"/>
-        <circle cx="765" cy="141" r="5" stroke="#a78bfa"/>
-        <circle cx="765" cy="199" r="5"/>
-        <circle cx="715" cy="228" r="5" stroke="#a78bfa"/>
-        <circle cx="665" cy="199" r="5"/>
-        <circle cx="665" cy="141" r="5" stroke="#a78bfa"/>
-      </g>
-
-      <!-- Pulsing Central AI Core -->
-      <circle cx="715" cy="170" r="18" fill="#22d3ee" fill-opacity="0.14">
-        <animate attributeName="r" values="16;24;16" dur="3s" repeatCount="indefinite"/>
-        <animate attributeName="fill-opacity" values="0.22;0.06;0.22" dur="3s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="715" cy="170" r="11" fill="url(#orbCore)" filter="url(#strongGlow)">
-        <animate attributeName="r" values="10;12.5;10" dur="3s" repeatCount="indefinite"/>
-      </circle>
-
-      <!-- Micro HUD Labels -->
-      <text x="790" y="38" fill="#38bdf8" fill-opacity="0.85" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="1">NEURAL.CORE</text>
-      <text x="774" y="310" fill="#a78bfa" fill-opacity="0.85" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="1">BUILD // 2026</text>
     </g>
   </g>
 
-  <!-- Crisp Animated Border Overlay -->
-  <rect x="2" y="2" width="896" height="336" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.6" stroke-opacity="0.72"/>
+  <!-- Crisp Luminous Border -->
+  <rect x="2" y="2" width="896" height="352" rx="22" fill="none" stroke="url(#cardBorder)" stroke-width="1.6" stroke-opacity="0.75"/>
 </svg>

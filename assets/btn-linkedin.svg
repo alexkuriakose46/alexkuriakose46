@@ -1,13 +1,13 @@
-<svg width="178" height="40" viewBox="0 0 178 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LinkedIn">
+<svg width="178" height="42" viewBox="0 0 178 42" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LinkedIn">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="178" y2="40" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0b1426"/>
-      <stop offset="100%" stop-color="#101d38"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="178" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="176" height="38" rx="10" fill="url(#bg)" stroke="#0ea5e9" stroke-opacity="0.55" stroke-width="1.2"/>
-  <rect x="12" y="9" width="22" height="22" rx="5" fill="#0A66C2"/>
-  <path d="M18.2 26H20.6V18.2H18.2V26ZM19.4 14.3C18.6 14.3 18 14.9 18 15.7C18 16.5 18.6 17.1 19.4 17.1C20.2 17.1 20.8 16.5 20.8 15.7C20.8 14.9 20.2 14.3 19.4 14.3ZM22.4 26H24.8V21.7C24.8 20.5 25.3 19.9 26.3 19.9C27.2 19.9 27.6 20.6 27.6 21.7V26H30V21.2C30 19 28.8 17.9 27 17.9C25.8 17.9 25.1 18.5 24.8 19.1V18.2H22.4V26Z" fill="#ffffff"/>
-  <text x="48" y="24.5" fill="#e0f2fe" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.2">LinkedIn</text>
-  <path d="M156 16 L161 20 L156 24" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1" y="1" width="176" height="40" rx="12" fill="url(#bg)" stroke="#bae6fd" stroke-opacity="0.78" stroke-width="1.3"/>
+  <rect x="11" y="9" width="24" height="24" rx="6" fill="#ffffff" fill-opacity="0.2"/>
+  <path d="M18.2 26.8H20.6V19H18.2V26.8ZM19.4 15.1C18.6 15.1 18 15.7 18 16.5C18 17.3 18.6 17.9 19.4 17.9C20.2 17.9 20.8 17.3 20.8 16.5C20.8 15.7 20.2 15.1 19.4 15.1ZM22.4 26.8H24.8V22.5C24.8 21.3 25.3 20.7 26.3 20.7C27.2 20.7 27.6 21.4 27.6 22.5V26.8H30V22C30 19.8 28.8 18.7 27 18.7C25.8 18.7 25.1 19.3 24.8 19.9V19H22.4V26.8Z" fill="#ffffff"/>
+  <text x="48" y="25.5" fill="#ffffff" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700">LinkedIn</text>
+  <path d="M155 17 L160 21 L155 25" stroke="#e0f2fe" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
