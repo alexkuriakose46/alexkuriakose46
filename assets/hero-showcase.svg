@@ -1,0 +1,281 @@
+<svg width="100%" viewBox="0 0 900 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alex Kuriakose - AI Data Science Engineer">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#060a16"/>
+    </linearGradient>
+
+    <!-- Animated Neon Border Gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5d4">
+        <animate attributeName="stop-color" values="#00f5d4;#38bdf8;#8b5cf6;#00f5d4" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#8b5cf6">
+        <animate attributeName="stop-color" values="#8b5cf6;#00f5d4;#38bdf8;#8b5cf6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#8b5cf6;#00f5d4;#38bdf8" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Name Typography Gradient -->
+    <linearGradient id="nameGrad" x1="44" y1="80" x2="430" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <!-- Accent Divider Gradient -->
+    <linearGradient id="dividerGrad" x1="44" y1="0" x2="490" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="55%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Ambient Glows -->
+    <radialGradient id="coreAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.24"/>
+      <stop offset="48%" stop-color="#7c3aed" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="leftAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#6366f1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbCore" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </radialGradient>
+
+    <!-- Architectural Grid Pattern -->
+    <pattern id="techGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.48"/>
+      <circle cx="0" cy="0" r="1" fill="#38bdf8" fill-opacity="0.22"/>
+    </pattern>
+
+    <!-- Soft Grid Fade Mask -->
+    <radialGradient id="gridFadeGrad" cx="52%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="900" height="340" fill="url(#gridFadeGrad)"/>
+    </mask>
+
+    <!-- Subtle Cyan Glow Filter -->
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="strongGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="896" height="336" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main Card Background -->
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="896" height="336" rx="18" fill="url(#bgGrad)"/>
+    <rect x="2" y="2" width="896" height="336" fill="url(#techGrid)" mask="url(#gridMask)"/>
+
+    <!-- Ambient Volumetric Glows -->
+    <circle cx="230" cy="145" r="240" fill="url(#leftAura)"/>
+    <circle cx="715" cy="170" r="200" fill="url(#coreAura)"/>
+
+    <!-- Subtle Twinkling Background Nodes -->
+    <g fill="#7dd3fc">
+      <circle cx="535" cy="48" r="1.4" opacity="0.4">
+        <animate attributeName="opacity" values="0.15;0.85;0.15" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="585" cy="295" r="1.5" opacity="0.3">
+        <animate attributeName="opacity" values="0.2;0.9;0.2" dur="4.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="848" cy="92" r="1.2" opacity="0.5">
+        <animate attributeName="opacity" values="0.15;0.8;0.15" dur="2.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="486" cy="128" r="1.3" opacity="0.3">
+        <animate attributeName="opacity" values="0.1;0.75;0.1" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="615" cy="52" r="1.1" opacity="0.4">
+        <animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Corner Precision HUD Brackets -->
+    <g stroke="#22d3ee" stroke-width="1.5" stroke-opacity="0.55" fill="none">
+      <path d="M 18 34 L 18 18 L 34 18"/>
+      <path d="M 866 18 L 882 18 L 882 34"/>
+      <path d="M 18 306 L 18 322 L 34 322"/>
+      <path d="M 866 322 L 882 322 L 882 306"/>
+    </g>
+
+    <!-- LEFT SECTION: IDENTITY & TELEMETRY -->
+    <!-- Live Status Pill -->
+    <rect x="44" y="34" width="258" height="28" rx="14" fill="#0f172a" fill-opacity="0.9" stroke="#22d3ee" stroke-opacity="0.38" stroke-width="1"/>
+    <circle cx="62" cy="48" r="4" fill="#22c55e">
+      <animate attributeName="opacity" values="1;0.55;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="62" cy="48" r="4" fill="none" stroke="#22c55e" stroke-width="1.2">
+      <animate attributeName="r" values="4;10" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="76" y="52" fill="#a5f3fc" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">AI &amp; DATA LAB  •  ACTIVE</text>
+
+    <!-- Display Name -->
+    <text x="44" y="118" fill="url(#nameGrad)" filter="url(#softGlow)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">Alex Kuriakose</text>
+
+    <!-- Role Subtitle -->
+    <text x="44" y="149" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="600">
+      <tspan fill="#22d3ee">AI Data Science Engineer</tspan>
+      <tspan fill="#475569">   |   </tspan>
+      <tspan fill="#c4b5fd">Full-Stack Web Architect</tspan>
+    </text>
+
+    <!-- Animated Glowing Divider Line -->
+    <rect x="44" y="167" width="465" height="2" rx="1" fill="url(#dividerGrad)"/>
+    <circle cx="44" cy="168" r="2.6" fill="#00f5d4" filter="url(#softGlow)">
+      <animate attributeName="cx" values="44;440;44" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.25;0.9" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Glass Manifesto / Quote Terminal Bar (Cross-fading Phrases) -->
+    <rect x="44" y="186" width="472" height="44" rx="10" fill="#091020" fill-opacity="0.92" stroke="#1e3a5f" stroke-width="1"/>
+    <text x="61" y="213" fill="#22d3ee" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="14.5" font-weight="700">&gt;_</text>
+
+    <g font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="13.5" fill="#e2e8f0">
+      <text x="86" y="213" opacity="1">
+        Reality is still a work in progress.
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.22;0.25;1" dur="16s" repeatCount="indefinite"/>
+      </text>
+      <text x="86" y="213" opacity="0">
+        Designing intelligent algorithms &amp; living UI.
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.29;0.47;0.50;1" dur="16s" repeatCount="indefinite"/>
+      </text>
+      <text x="86" y="213" opacity="0">
+        Not here to repeat what's been done.
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.50;0.54;0.72;0.75;1" dur="16s" repeatCount="indefinite"/>
+      </text>
+      <text x="86" y="213" opacity="0">
+        What if it could be different?
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.79;0.96;1" dur="16s" repeatCount="indefinite"/>
+      </text>
+    </g>
+
+    <!-- Blinking Terminal Cursor -->
+    <rect x="494" y="200" width="2.5" height="16" rx="1" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;0.15;1" dur="1.05s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Capability Chips -->
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12" font-weight="600">
+      <rect x="44" y="248" width="144" height="32" rx="8" fill="#0d1b32" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="61" cy="264" r="3.5" fill="#38bdf8"/>
+      <text x="73" y="268" fill="#e0f2fe">Deep Learning</text>
+
+      <rect x="198" y="248" width="142" height="32" rx="8" fill="#151536" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="215" cy="264" r="3.5" fill="#a78bfa"/>
+      <text x="227" y="268" fill="#ede9fe">Data Science</text>
+
+      <rect x="350" y="248" width="166" height="32" rx="8" fill="#0b222e" stroke="#14b8a6" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="367" cy="264" r="3.5" fill="#2dd4bf"/>
+      <text x="379" y="268" fill="#ccfbf1">Full-Stack &amp; UI/UX</text>
+    </g>
+
+    <!-- Bottom Signature Strip -->
+    <text x="44" y="308" fill="#64748b" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="10.2" letter-spacing="1.1">KERALA, IN  //  PYTORCH  •  TENSORFLOW  •  REACT  •  NODE.JS  •  PYTHON</text>
+
+    <!-- RIGHT SECTION: HOLOGRAPHIC NEURAL CORE HUD -->
+    <g>
+      <!-- Backdrop Disc -->
+      <circle cx="715" cy="170" r="126" fill="#070c1a" fill-opacity="0.72" stroke="#1e293b" stroke-width="1"/>
+
+      <!-- Outer Rotating Telemetry Ring -->
+      <g>
+        <circle cx="715" cy="170" r="114" fill="none" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="18 10 6 10"/>
+        <circle cx="715" cy="56" r="3.2" fill="#00f5d4" filter="url(#softGlow)"/>
+        <circle cx="715" cy="284" r="2.6" fill="#38bdf8"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 715 170" to="360 715 170" dur="30s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Middle Counter-Rotating Orbital Ring -->
+      <g>
+        <circle cx="715" cy="170" r="90" fill="none" stroke="#8b5cf6" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="32 14 4 14"/>
+        <circle cx="805" cy="170" r="3.5" fill="#c084fc" filter="url(#softGlow)"/>
+        <circle cx="625" cy="170" r="2.5" fill="#22d3ee"/>
+        <animateTransform attributeName="transform" type="rotate" from="360 715 170" to="0 715 170" dur="18s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Inner Static Target Ring -->
+      <circle cx="715" cy="170" r="64" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1"/>
+
+      <!-- Neural Hexagon Connections -->
+      <g stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2">
+        <!-- Outer hex -->
+        <polygon points="715,112 765,141 765,199 715,228 665,199 665,141" fill="none" stroke="#8b5cf6" stroke-opacity="0.45"/>
+        <!-- Synapses to core -->
+        <line x1="715" y1="170" x2="715" y2="112"/>
+        <line x1="715" y1="170" x2="765" y2="141"/>
+        <line x1="715" y1="170" x2="765" y2="199"/>
+        <line x1="715" y1="170" x2="715" y2="228"/>
+        <line x1="715" y1="170" x2="665" y2="199"/>
+        <line x1="715" y1="170" x2="665" y2="141"/>
+        <!-- Cross connections -->
+        <line x1="715" y1="112" x2="765" y2="199" stroke-opacity="0.2"/>
+        <line x1="765" y1="141" x2="665" y2="199" stroke-opacity="0.2"/>
+        <line x1="665" y1="141" x2="765" y2="199" stroke-opacity="0.2"/>
+      </g>
+
+      <!-- Moving Data Packets Along Neural Edges -->
+      <circle r="2.6" fill="#00f5d4" filter="url(#softGlow)">
+        <animateMotion dur="3.2s" repeatCount="indefinite" path="M 715 170 L 715 112 L 765 141 L 715 170"/>
+      </circle>
+      <circle r="2.4" fill="#c084fc" filter="url(#softGlow)">
+        <animateMotion dur="3.8s" repeatCount="indefinite" path="M 715 170 L 665 199 L 715 228 L 765 199 L 715 170"/>
+      </circle>
+
+      <!-- Outer Neural Nodes -->
+      <g fill="#0b1326" stroke="#22d3ee" stroke-width="1.6">
+        <circle cx="715" cy="112" r="5"/>
+        <circle cx="765" cy="141" r="5" stroke="#a78bfa"/>
+        <circle cx="765" cy="199" r="5"/>
+        <circle cx="715" cy="228" r="5" stroke="#a78bfa"/>
+        <circle cx="665" cy="199" r="5"/>
+        <circle cx="665" cy="141" r="5" stroke="#a78bfa"/>
+      </g>
+
+      <!-- Pulsing Central AI Core -->
+      <circle cx="715" cy="170" r="18" fill="#22d3ee" fill-opacity="0.14">
+        <animate attributeName="r" values="16;24;16" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="fill-opacity" values="0.22;0.06;0.22" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="715" cy="170" r="11" fill="url(#orbCore)" filter="url(#strongGlow)">
+        <animate attributeName="r" values="10;12.5;10" dur="3s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Micro HUD Labels -->
+      <text x="790" y="38" fill="#38bdf8" fill-opacity="0.85" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="1">NEURAL.CORE</text>
+      <text x="774" y="310" fill="#a78bfa" fill-opacity="0.85" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="1">BUILD // 2026</text>
+    </g>
+  </g>
+
+  <!-- Crisp Animated Border Overlay -->
+  <rect x="2" y="2" width="896" height="336" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.6" stroke-opacity="0.72"/>
+</svg>

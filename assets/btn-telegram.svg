@@ -1,0 +1,13 @@
+<svg width="178" height="40" viewBox="0 0 178 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Telegram">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="178" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1628"/>
+      <stop offset="100%" stop-color="#0f2038"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="176" height="38" rx="10" fill="url(#bg)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2"/>
+  <rect x="12" y="9" width="22" height="22" rx="5" fill="#229ED9"/>
+  <path d="M29.2 14.8 L16.2 19.8 C15.6 20 15.6 20.4 16.1 20.6 L19.4 21.6 L27 16.8 C27.3 16.6 27.6 16.7 27.4 16.9 L21.2 22.5 L21 25.6 C21.3 25.6 21.5 25.4 21.7 25.2 L23.3 23.7 L26.6 26.1 C27.2 26.4 27.6 26.2 27.8 25.5 L29.9 15.6 C30.1 14.9 29.7 14.6 29.2 14.8 Z" fill="#ffffff"/>
+  <text x="48" y="24.5" fill="#e0f2fe" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.2">Telegram</text>
+  <path d="M156 16 L161 20 L156 24" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

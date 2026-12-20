@@ -1,0 +1,101 @@
+<svg width="100%" viewBox="0 0 900 218" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Engineering Overview and Core Focus">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="440" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070c18"/>
+      <stop offset="100%" stop-color="#0d1527"/>
+    </linearGradient>
+
+    <linearGradient id="borderLeft" x1="0" y1="0" x2="440" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="barCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <linearGradient id="barTeal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+
+    <linearGradient id="barViolet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#e879f9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- LEFT BENTO CARD: PROFILE TERMINAL -->
+  <rect x="2" y="2" width="438" height="214" rx="16" fill="url(#cardBg)" stroke="url(#borderLeft)" stroke-width="1.3"/>
+  <!-- Header bar -->
+  <path d="M 2 18 Q 2 2 18 2 L 424 2 Q 440 2 440 18 L 440 38 L 2 38 Z" fill="#0b1222"/>
+  <line x1="2" y1="38" x2="440" y2="38" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="22" cy="20" r="5" fill="#ff5f56"/>
+  <circle cx="40" cy="20" r="5" fill="#ffbd2e"/>
+  <circle cx="58" cy="20" r="5" fill="#27c93f"/>
+  <text x="82" y="24" fill="#94a3b8" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600">alex@ai-lab  ~  profile.json</text>
+
+  <!-- JSON Lines -->
+  <g font-family="'Cascadia Code', Consolas, monospace" font-size="12.2">
+    <text x="20" y="64" fill="#64748b">{</text>
+
+    <text x="34" y="88">
+      <tspan fill="#38bdf8">"name"</tspan><tspan fill="#64748b">:     </tspan><tspan fill="#e2e8f0">"Alex Kuriakose"</tspan><tspan fill="#64748b">,</tspan>
+    </text>
+    <text x="34" y="112">
+      <tspan fill="#38bdf8">"role"</tspan><tspan fill="#64748b">:     </tspan><tspan fill="#2dd4bf">"AI &amp; Data Science Engineer"</tspan><tspan fill="#64748b">,</tspan>
+    </text>
+    <text x="34" y="136">
+      <tspan fill="#38bdf8">"stack"</tspan><tspan fill="#64748b">:    </tspan><tspan fill="#c4b5fd">["PyTorch", "TensorFlow", "React"]</tspan><tspan fill="#64748b">,</tspan>
+    </text>
+    <text x="34" y="160">
+      <tspan fill="#38bdf8">"mindset"</tspan><tspan fill="#64748b">:  </tspan><tspan fill="#fde68a">"What if it could be different?"</tspan><tspan fill="#64748b">,</tspan>
+    </text>
+    <text x="34" y="184">
+      <tspan fill="#38bdf8">"status"</tspan><tspan fill="#64748b">:   </tspan><tspan fill="#4ade80">"Shipping Private AI Systems"</tspan>
+    </text>
+
+    <text x="20" y="204" fill="#64748b">}</text>
+  </g>
+
+  <!-- RIGHT BENTO CARD: CORE ENGINEERING PILLARS -->
+  <rect x="460" y="2" width="438" height="214" rx="16" fill="url(#cardBg)" stroke="url(#borderLeft)" stroke-width="1.3"/>
+  <path d="M 460 18 Q 460 2 476 2 L 882 2 Q 898 2 898 18 L 898 38 L 460 38 Z" fill="#0b1222"/>
+  <line x1="460" y1="38" x2="898" y2="38" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="480" cy="20" r="4" fill="#22d3ee">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="494" y="24" fill="#e2e8f0" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">// CORE ENGINEERING PILLARS</text>
+
+  <!-- Pillar 1 -->
+  <g>
+    <text x="480" y="68" fill="#f1f5f9" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700">01 · AI &amp; Deep Learning</text>
+    <text x="876" y="68" text-anchor="end" fill="#38bdf8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">PyTorch · TensorFlow</text>
+    <rect x="480" y="78" width="396" height="8" rx="4" fill="#131c31"/>
+    <rect x="480" y="78" width="356" height="8" rx="4" fill="url(#barCyan)">
+      <animate attributeName="width" values="338;364;338" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Pillar 2 -->
+  <g>
+    <text x="480" y="122" fill="#f1f5f9" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700">02 · Data Science &amp; Analytics</text>
+    <text x="876" y="122" text-anchor="end" fill="#2dd4bf" font-family="'Cascadia Code', Consolas, monospace" font-size="11">Python · SQL · ML</text>
+    <rect x="480" y="132" width="396" height="8" rx="4" fill="#131c31"/>
+    <rect x="480" y="132" width="332" height="8" rx="4" fill="url(#barTeal)">
+      <animate attributeName="width" values="316;344;316" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Pillar 3 -->
+  <g>
+    <text x="480" y="176" fill="#f1f5f9" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700">03 · Full-Stack &amp; UI/UX Systems</text>
+    <text x="876" y="176" text-anchor="end" fill="#c084fc" font-family="'Cascadia Code', Consolas, monospace" font-size="11">React · Node · Design</text>
+    <rect x="480" y="186" width="396" height="8" rx="4" fill="#131c31"/>
+    <rect x="480" y="186" width="340" height="8" rx="4" fill="url(#barViolet)">
+      <animate attributeName="width" values="324;352;324" dur="4.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

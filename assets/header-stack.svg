@@ -1,0 +1,23 @@
+<svg width="100%" viewBox="0 0 900 54" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tech Stack and Ecosystem">
+  <defs>
+    <linearGradient id="lineL" x1="0" y1="0" x2="290" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="lineR" x1="610" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pillBorder" x1="305" y1="8" x2="595" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <line x1="10" y1="27" x2="292" y2="27" stroke="url(#lineL)" stroke-width="1.4"/>
+  <line x1="608" y1="27" x2="890" y2="27" stroke="url(#lineR)" stroke-width="1.4"/>
+  <rect x="305" y="8" width="290" height="38" rx="19" fill="#091121" stroke="url(#pillBorder)" stroke-width="1.2" stroke-opacity="0.75"/>
+  <circle cx="328" cy="27" r="3.5" fill="#22d3ee">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="456" y="31.5" text-anchor="middle" fill="#f1f5f9" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.6">TECH STACK &amp; ECOSYSTEM</text>
+</svg>
