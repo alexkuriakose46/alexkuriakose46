@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-showcase.svg?v=3" width="100%" alt="Alex Kuriakose — AI Data Science Engineer" />
+<img src="./assets/hero-showcase.svg?v=4" width="100%" alt="Alex Kuriakose — Senior Research and Development Head" />
 
 <br><br>
 
@@ -8,7 +8,7 @@
 
 <br><br>
 
-<img src="./assets/bento-overview.svg?v=3" width="100%" alt="Engineering Overview and Core Focus" />
+<img src="./assets/bento-overview.svg?v=4" width="100%" alt="R&D Overview and Core Pillars" />
 
 </div>
 
@@ -33,7 +33,7 @@
 <br>
 
 <p align="center">
-  <img height="165" src="./github-stats.svg?v=3" alt="Profile Snapshot" />
+  <img height="165" src="./github-stats.svg?v=4" alt="R&D Snapshot" />
   &nbsp;&nbsp;
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexkuriakose46&theme=tokyonight&border_color=7dd3fc&border_radius=14&bg_color=064e89&title_color=ffffff&text_color=e0f2fe" alt="Top Languages" />
 </p>
@@ -48,6 +48,6 @@
 
 <div align="center">
 
-<img src="./assets/footer-wave.svg?v=3" width="100%" alt="Let's build something extraordinary" />
+<img src="./assets/footer-wave.svg?v=4" width="100%" alt="Let's build something extraordinary" />
 
 </div>
